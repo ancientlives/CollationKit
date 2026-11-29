@@ -6,7 +6,7 @@ All notable changes to CollationKit are recorded here. The format follows
 interchange has its own `schemaVersion` (currently 3). The design history behind each change is in
 [`docs/development/DEVELOPMENT_LOG.md`](docs/development/DEVELOPMENT_LOG.md).
 
-## [0.3.0] — Unreleased (research preview)
+## [0.3.0] — 2026-11-29 (research preview)
 
 The first tagged release. It fixes the release blockers found by the October 2026 review
 ([`docs/development/review-2026-10/`](docs/development/review-2026-10/README.md)).
@@ -62,5 +62,5 @@ The first tagged release. It fixes the release blockers found by the October 202
 First public release of the repository: the engine, the `collate` CLI, the interactive HTML viewer, the conformance
 corpus and JSON Schema, the Verne evaluation corpus, the documentation and the project website.
 
-[0.3.0]: https://github.com/ancientlives/CollationKit/compare/5da491c...main
+[0.3.0]: https://github.com/ancientlives/CollationKit/compare/5da491c...v0.3.0
 [0.1.0]: https://github.com/ancientlives/CollationKit/commit/5da491c
