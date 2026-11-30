@@ -3,7 +3,10 @@ message: "If you use CollationKit in your research, please cite it as below."
 title: "CollationKit: transposition-aware scholarly textual collation"
 type: software
 authors:
-  - name: "ancientlives"
+  - family-names: "Hayward"
+    given-names: "Nicholas J."
+    orcid: "https://orcid.org/0009-0004-2989-7912"
+    affiliation: "Department of Computer Science, Loyola University Chicago"
 repository-code: "https://github.com/ancientlives/CollationKit"
 url: "https://ancientlives.github.io/CollationKit/"
 license: MIT
